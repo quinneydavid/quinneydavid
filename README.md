@@ -3,6 +3,7 @@
 I build self-hosted apps for the things I do at home. Work stuff is at [@davidquinney](https://github.com/davidquinney).
 
 **Apps**
+- **[satmux go](https://github.com/quinneydavid/satmux-go):** Speeds Up In-Flight Wi-Fi via Multiplexed Connections
 - **[GT7 Copilot](https://github.com/quinneydavid/gt7-copilot):** AI Companion for Gran Turismo 7
 - **[OpenBrisket](https://github.com/quinneydavid/openbrisket):** BBQ as Code
 - **[Hub Warmer](https://github.com/quinneydavid/hub-warmer):** Plex Cache Warmer
