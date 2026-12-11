@@ -4,7 +4,7 @@ I build self-hosted apps for the things I do at home. Work stuff is at [@davidqu
 
 **Apps**
 - **[ShipOps](https://github.com/quinneydavid/shipops):** Send an Idea to Your Agent, Get Back a Working App ([demo](https://claude.ai/artifact/QGSw81jxjvRudKwfKYUcUL))
-- **[satmux go](https://github.com/quinneydavid/satmux-go):** Speeds Up In-Flight Wi-Fi via Multiplexed Connections
+- **[satmux go](https://github.com/quinneydavid/satmux-go):** Speeds Up In-Flight Wi-Fi via Multiplexed Connections ([demo](https://claude.ai/artifact/KUmwD2SBHb4BhPhM7xAxid))
 - **[GT7 Copilot](https://github.com/quinneydavid/gt7-copilot):** AI Companion for Gran Turismo 7 ([demo](https://claude.ai/artifact/TNz4eftwVaR6LSzwqNiZee))
 - **[OpenBrisket](https://github.com/quinneydavid/openbrisket):** BBQ as Code ([demo](https://claude.ai/artifact/Q8QXwFMV6psoumZ4VDv3zG))
 - **[Hub Warmer](https://github.com/quinneydavid/hub-warmer):** Plex Cache Warmer
