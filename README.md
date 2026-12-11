@@ -27,9 +27,9 @@ I build self-hosted apps for the things I do at home. Work stuff is at [@davidqu
 
 **Recent activity**
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/quinneydavid/quinneydavid/pull/1) in [quinneydavid/quinneydavid](https://github.com/quinneydavid/quinneydavid)
-2. 💪 Opened PR [#1](https://github.com/quinneydavid/quinneydavid/pull/1) in [quinneydavid/quinneydavid](https://github.com/quinneydavid/quinneydavid)
-3. 🎉 Merged PR [#1](https://github.com/quinneydavid/satmux-go/pull/1) in [quinneydavid/satmux-go](https://github.com/quinneydavid/satmux-go)
-4. 💪 Opened PR [#1](https://github.com/quinneydavid/satmux-go/pull/1) in [quinneydavid/satmux-go](https://github.com/quinneydavid/satmux-go)
-5. 🎉 Merged PR [#211](https://github.com/bitr8/agregarr-dev/pull/211) in [bitr8/agregarr-dev](https://github.com/bitr8/agregarr-dev)
+1. 🎉 Merged PR [#3](https://github.com/quinneydavid/quinneydavid/pull/3) in [quinneydavid/quinneydavid](https://github.com/quinneydavid/quinneydavid)
+2. 💪 Opened PR [#3](https://github.com/quinneydavid/quinneydavid/pull/3) in [quinneydavid/quinneydavid](https://github.com/quinneydavid/quinneydavid)
+3. 🎉 Merged PR [#2](https://github.com/quinneydavid/quinneydavid/pull/2) in [quinneydavid/quinneydavid](https://github.com/quinneydavid/quinneydavid)
+4. 💪 Opened PR [#2](https://github.com/quinneydavid/quinneydavid/pull/2) in [quinneydavid/quinneydavid](https://github.com/quinneydavid/quinneydavid)
+5. 🎉 Merged PR [#1](https://github.com/quinneydavid/quinneydavid/pull/1) in [quinneydavid/quinneydavid](https://github.com/quinneydavid/quinneydavid)
 <!--END_SECTION:activity-->
