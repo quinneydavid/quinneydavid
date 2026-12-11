@@ -5,10 +5,10 @@ I build self-hosted apps for the things I do at home. Work stuff is at [@davidqu
 **Apps**
 - **[ShipOps](https://github.com/quinneydavid/shipops):** Send an Idea to Your Agent, Get Back a Working App ([demo](https://claude.ai/artifact/QGSw81jxjvRudKwfKYUcUL))
 - **[satmux go](https://github.com/quinneydavid/satmux-go):** Speeds Up In-Flight Wi-Fi via Multiplexed Connections
-- **[GT7 Copilot](https://github.com/quinneydavid/gt7-copilot):** AI Companion for Gran Turismo 7
-- **[OpenBrisket](https://github.com/quinneydavid/openbrisket):** BBQ as Code
+- **[GT7 Copilot](https://github.com/quinneydavid/gt7-copilot):** AI Companion for Gran Turismo 7 ([demo](https://claude.ai/artifact/TNz4eftwVaR6LSzwqNiZee))
+- **[OpenBrisket](https://github.com/quinneydavid/openbrisket):** BBQ as Code ([demo](https://claude.ai/artifact/Q8QXwFMV6psoumZ4VDv3zG))
 - **[Hub Warmer](https://github.com/quinneydavid/hub-warmer):** Plex Cache Warmer
-- **[SG Miles Advisor](https://github.com/quinneydavid/sg-miles-advisor):** Singapore Credit Cards Advisor
+- **[SG Miles Advisor](https://github.com/quinneydavid/sg-miles-advisor):** Singapore Credit Cards Advisor ([demo](https://claude.ai/artifact/Lm7bn3ZhechGa8Rk6nZ38y))
 - **[maybank-manchester-united-bot](https://github.com/quinneydavid/maybank-manchester-united-bot):** Telegram bot for Manchester United Matches
 
 **Infrastructure as code**
