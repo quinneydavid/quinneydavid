@@ -2,6 +2,9 @@
 
 I build self-hosted apps for the things I do at home. Work stuff is at [@davidquinney](https://github.com/davidquinney).
 
+**Research**
+- **[Exunique](https://github.com/quinneydavid/exunique):** HTTP Request Checker with a Mathematical Proof, Written in Anthropic's Rattle ([demo](https://claude.ai/artifact/Tce1m6fCRC3AfKLMw49G5t))
+
 **Apps**
 - **[ShipOps](https://github.com/quinneydavid/shipops):** Send an Idea to Your Agent, Get Back a Working App ([demo](https://claude.ai/artifact/QGSw81jxjvRudKwfKYUcUL))
 - **[satmux go](https://github.com/quinneydavid/satmux-go):** Speeds Up In-Flight Wi-Fi via Multiplexed Connections ([demo](https://claude.ai/artifact/KUmwD2SBHb4BhPhM7xAxid))
