@@ -30,9 +30,9 @@ I build self-hosted apps for the things I do at home. Work stuff is at [@davidqu
 
 **Recent activity**
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#1469](https://github.com/anthropics/rattle/issues/1469) in [anthropics/rattle](https://github.com/anthropics/rattle)
-2. 🎉 Merged PR [#3](https://github.com/quinneydavid/quinneydavid/pull/3) in [quinneydavid/quinneydavid](https://github.com/quinneydavid/quinneydavid)
-3. 💪 Opened PR [#3](https://github.com/quinneydavid/quinneydavid/pull/3) in [quinneydavid/quinneydavid](https://github.com/quinneydavid/quinneydavid)
-4. 🎉 Merged PR [#2](https://github.com/quinneydavid/quinneydavid/pull/2) in [quinneydavid/quinneydavid](https://github.com/quinneydavid/quinneydavid)
-5. 💪 Opened PR [#2](https://github.com/quinneydavid/quinneydavid/pull/2) in [quinneydavid/quinneydavid](https://github.com/quinneydavid/quinneydavid)
+1. 🎉 Merged PR [#19](https://github.com/quinneydavid/sg-miles-advisor/pull/19) in [quinneydavid/sg-miles-advisor](https://github.com/quinneydavid/sg-miles-advisor)
+2. 💪 Opened PR [#19](https://github.com/quinneydavid/sg-miles-advisor/pull/19) in [quinneydavid/sg-miles-advisor](https://github.com/quinneydavid/sg-miles-advisor)
+3. 🎉 Merged PR [#18](https://github.com/quinneydavid/sg-miles-advisor/pull/18) in [quinneydavid/sg-miles-advisor](https://github.com/quinneydavid/sg-miles-advisor)
+4. 💪 Opened PR [#18](https://github.com/quinneydavid/sg-miles-advisor/pull/18) in [quinneydavid/sg-miles-advisor](https://github.com/quinneydavid/sg-miles-advisor)
+5. ℹ️ Labeled issue [#56](https://github.com/rattlelang/awesome-rattle/issues/56) in [rattlelang/awesome-rattle](https://github.com/rattlelang/awesome-rattle)
 <!--END_SECTION:activity-->
