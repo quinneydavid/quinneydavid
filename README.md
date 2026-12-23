@@ -30,9 +30,9 @@ I build self-hosted apps for the things I do at home. Work stuff is at [@davidqu
 
 **Recent activity**
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#19](https://github.com/quinneydavid/sg-miles-advisor/pull/19) in [quinneydavid/sg-miles-advisor](https://github.com/quinneydavid/sg-miles-advisor)
-2. 💪 Opened PR [#19](https://github.com/quinneydavid/sg-miles-advisor/pull/19) in [quinneydavid/sg-miles-advisor](https://github.com/quinneydavid/sg-miles-advisor)
-3. 🎉 Merged PR [#18](https://github.com/quinneydavid/sg-miles-advisor/pull/18) in [quinneydavid/sg-miles-advisor](https://github.com/quinneydavid/sg-miles-advisor)
-4. 💪 Opened PR [#18](https://github.com/quinneydavid/sg-miles-advisor/pull/18) in [quinneydavid/sg-miles-advisor](https://github.com/quinneydavid/sg-miles-advisor)
-5. ℹ️ Labeled issue [#56](https://github.com/rattlelang/awesome-rattle/issues/56) in [rattlelang/awesome-rattle](https://github.com/rattlelang/awesome-rattle)
+1. 🚀 Published release [SongDrop 0.2.0](https://github.com/quinneydavid/aurral-songdrop/releases/tag/v0.2.0) in [quinneydavid/aurral-songdrop](https://github.com/quinneydavid/aurral-songdrop)
+2. 🚀 Published release [SongDrop 0.1.0](https://github.com/quinneydavid/aurral-songdrop/releases/tag/v0.1.0) in [quinneydavid/aurral-songdrop](https://github.com/quinneydavid/aurral-songdrop)
+3. 🎉 Merged PR [#19](https://github.com/quinneydavid/sg-miles-advisor/pull/19) in [quinneydavid/sg-miles-advisor](https://github.com/quinneydavid/sg-miles-advisor)
+4. 💪 Opened PR [#19](https://github.com/quinneydavid/sg-miles-advisor/pull/19) in [quinneydavid/sg-miles-advisor](https://github.com/quinneydavid/sg-miles-advisor)
+5. 🎉 Merged PR [#18](https://github.com/quinneydavid/sg-miles-advisor/pull/18) in [quinneydavid/sg-miles-advisor](https://github.com/quinneydavid/sg-miles-advisor)
 <!--END_SECTION:activity-->
